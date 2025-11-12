@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/Project/MLflow/mlruns/0/6ceefed9fa2d490c9007a29d0f4ffbde/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6ceefed9fa2d490c9007a29d0f4ffbde
+run_name: invincible-toad-209
+run_uuid: 6ceefed9fa2d490c9007a29d0f4ffbde
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762950740067
+status: 1
+tags: []
+user_id: ADMIN
